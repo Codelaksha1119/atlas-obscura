@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore the map | Atlas Obscura</title><meta name="description" content="Search and filter extraordinary places on an interactive world map.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Inter:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages/cards.css"><link rel="stylesheet" href="css/pages/map.css"><link rel="stylesheet" href="css/pages/explore.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+</head><body class="xp-page">
+<main id="main" class="xp">
+ <aside class="side" id="side" aria-label="Search and filters">
+  <div><p class="mono muted">Atlas of the unordinary</p><h1>Explore</h1></div>
+  <div class="field"><label for="q" class="sr-only">Search places or countries</label><input id="q" type="search" placeholder="Search a place or country" autocomplete="off"></div>
+  <div class="fgroup"><p class="mono muted" id="lc">Continent</p><div class="chips" id="fc" role="group" aria-labelledby="lc"></div></div>
+  <div class="fgroup"><p class="mono muted" id="lg">Category</p><div class="chips" id="fg" role="group" aria-labelledby="lg"></div></div>
+  <div class="side__list"><div class="side__bar"><p class="mono muted" id="count" role="status"></p><button class="mono ulink" id="reset" type="button">Clear filters</button></div><div id="res" class="res-list"></div></div>
+ </aside>
+ <section class="xmap" aria-label="World map"><div id="xmap" class="atlas-map"></div><div class="gridlines"></div><p class="readout mono" id="readout" aria-hidden="true">00.0000°N  000.0000°E</p>
+  <button class="fab btn" id="fab" type="button" aria-expanded="false" aria-controls="side">Filters</button></section>
+ <aside class="panel" id="panel" aria-label="Destination preview" aria-live="polite"></aside>
+</main><footer class="footer" hidden></footer><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script type="module" src="js/pages/explore.js"></script></body></html>

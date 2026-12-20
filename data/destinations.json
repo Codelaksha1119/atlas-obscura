@@ -1,0 +1,1118 @@
+{
+ "collections": [
+  {
+   "id": "unreal",
+   "name": "Places That Look Unreal",
+   "blurb": "Landscapes that read as retouched, and aren't. Salt, acid and mirrored water."
+  },
+  {
+   "id": "forgotten",
+   "name": "Forgotten Worlds",
+   "blurb": "Places people built, left and slowly handed back."
+  },
+  {
+   "id": "underground",
+   "name": "Wonders Beneath the Earth",
+   "blurb": "Caves and cities cut into rock, where light arrives from above or not at all."
+  },
+  {
+   "id": "nature",
+   "name": "Nature's Mysteries",
+   "blurb": "Geology and ecology that still raise questions."
+  },
+  {
+   "id": "isolated",
+   "name": "The World's Most Isolated Places",
+   "blurb": "Distance is the point. Long journeys, few visitors."
+  },
+  {
+   "id": "human",
+   "name": "Extraordinary Human Creations",
+   "blurb": "Human hands at a scale that is hard to explain."
+  }
+ ],
+ "destinations": [
+  {
+   "id": "socotra",
+   "name": "Socotra",
+   "country": "Yemen",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 12.5,
+    "lng": 53.9
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Isolated"
+   ],
+   "collection": "isolated",
+   "tagline": "An island that evolved on its own terms.",
+   "intro": "Socotra is an archipelago in the Arabian Sea, far closer to Somalia than to mainland Yemen. Its dragon's blood trees give the highlands an otherworldly silhouette.",
+   "history": "Socotra has been known to traders since antiquity and became a UNESCO World Heritage Site in 2008 for its biodiversity.",
+   "facts": [
+    "A large share of its plant species grow nowhere else on Earth.",
+    "The island separated from the mainland millions of years ago, which explains its distinct flora.",
+    "Socotri, a Semitic language that is not written in everyday use, is spoken on the island."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "danakil-depression"
+   ],
+   "wiki": "Socotra"
+  },
+  {
+   "id": "salar-de-uyuni",
+   "name": "Salar de Uyuni",
+   "country": "Bolivia",
+   "continent": "South America",
+   "coordinates": {
+    "lat": -20.1338,
+    "lng": -67.4891
+   },
+   "categories": [
+    "Unreal",
+    "Landscapes"
+   ],
+   "collection": "unreal",
+   "tagline": "The largest salt flat on Earth.",
+   "intro": "Uyuni spans roughly 10,000 square kilometres of the Bolivian Altiplano. In the rainy season a thin layer of water turns it into an enormous mirror.",
+   "history": "The flat is the remnant of prehistoric lakes that dried up. It also holds a significant share of the world's known lithium reserves.",
+   "facts": [
+    "It sits at an altitude of about 3,650 metres.",
+    "Its flatness makes it useful for calibrating satellite altimeters.",
+    "Isla Incahuasi, a rocky outcrop covered in giant cacti, rises from the salt near its centre."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "lencois-maranhenses",
+    "deadvlei"
+   ],
+   "wiki": "Salar_de_Uyuni"
+  },
+  {
+   "id": "danakil-depression",
+   "name": "Danakil Depression",
+   "country": "Ethiopia",
+   "continent": "Africa",
+   "coordinates": {
+    "lat": 14.2417,
+    "lng": 40.2989
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Landscapes"
+   ],
+   "collection": "unreal",
+   "tagline": "Acid pools, salt plains and some of the hottest ground on Earth.",
+   "intro": "The Danakil, with Dallol at its centre, is a volcanic basin where hydrothermal activity paints the ground in yellow, green and rust.",
+   "history": "The depression lies in the Afar Triangle, where tectonic plates are slowly pulling apart. Afar salt caravans have worked the area for centuries.",
+   "facts": [
+    "Parts of it lie well below sea level.",
+    "Dallol is regularly cited among the hottest inhabited places by average temperature.",
+    "Erta Ale, a volcano with a long-lived lava lake, rises within the same depression."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "socotra"
+   ],
+   "wiki": "Danakil_Depression"
+  },
+  {
+   "id": "son-doong",
+   "name": "Sơn Đoòng Cave",
+   "country": "Vietnam",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 17.46,
+    "lng": 106.29
+   },
+   "categories": [
+    "Underground",
+    "Nature's Mysteries"
+   ],
+   "collection": "underground",
+   "tagline": "A cave large enough to hold its own weather and forest.",
+   "intro": "Sơn Đoòng, in Phong Nha-Kẻ Bàng National Park, is among the largest known caves in the world by volume, with collapsed ceilings that let jungle grow inside.",
+   "history": "Local man Hồ Khanh found the entrance in 1991. It was not widely explored until British cavers surveyed it in 2009.",
+   "facts": [
+    "Skylights called dolines allow light to reach the cave floor.",
+    "Access is limited to permit-holding guided expeditions.",
+    "Beneath its skylights the cave holds jungle vegetation, and an underground river runs through it."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "giants-causeway"
+   ],
+   "wiki": "Sơn_Đoòng_Cave"
+  },
+  {
+   "id": "giants-causeway",
+   "name": "Giant's Causeway",
+   "country": "United Kingdom",
+   "continent": "Europe",
+   "coordinates": {
+    "lat": 55.2408,
+    "lng": -6.5116
+   },
+   "categories": [
+    "Landscapes",
+    "Nature's Mysteries"
+   ],
+   "collection": "nature",
+   "tagline": "Forty thousand basalt columns on the Antrim coast.",
+   "intro": "Thousands of interlocking, mostly hexagonal basalt columns step down into the North Atlantic on the coast of Northern Ireland.",
+   "history": "The columns formed roughly 60 million years ago from cooling lava. Irish folklore credits the giant Fionn mac Cumhaill with building it.",
+   "facts": [
+    "It is a UNESCO World Heritage Site, inscribed in 1986.",
+    "Similar basalt formations appear at Fingal's Cave in Scotland.",
+    "Most columns have six sides, though some have four, five, seven or eight."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "fingals-cave"
+   ],
+   "wiki": "Giant's_Causeway"
+  },
+  {
+   "id": "fingals-cave",
+   "name": "Fingal's Cave",
+   "country": "United Kingdom",
+   "continent": "Europe",
+   "coordinates": {
+    "lat": 56.4333,
+    "lng": -6.3389
+   },
+   "categories": [
+    "Underground",
+    "Landscapes"
+   ],
+   "collection": "underground",
+   "tagline": "A sea cave built from basalt columns.",
+   "intro": "On the uninhabited island of Staffa in the Inner Hebrides, the cave's walls are formed of hexagonal basalt columns, and waves echo through its chamber.",
+   "history": "The cave drew visitors in the 18th century and inspired Mendelssohn's Hebrides overture.",
+   "facts": [
+    "It shares its geology with the Giant's Causeway.",
+    "Staffa is reached by boat from nearby islands.",
+    "Its Gaelic name, Uamh-Binn, is usually translated as the cave of melody."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "giants-causeway"
+   ],
+   "wiki": "Fingal's_Cave"
+  },
+  {
+   "id": "derinkuyu",
+   "name": "Derinkuyu Underground City",
+   "country": "Türkiye",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 38.3736,
+    "lng": 34.7344
+   },
+   "categories": [
+    "Human Creations",
+    "Underground"
+   ],
+   "collection": "human",
+   "tagline": "A city dug downward into volcanic rock.",
+   "intro": "Derinkuyu in Cappadocia is a multi-level underground complex carved into soft volcanic tuff, with rooms, tunnels and ventilation shafts.",
+   "history": "The origins of the Cappadocian underground cities are debated. They were certainly expanded and used during the Byzantine period.",
+   "facts": [
+    "It reaches roughly 60 metres in depth across multiple levels.",
+    "It could be sealed from inside with large rolling stone doors.",
+    "It came to wider attention in 1963, when a resident renovating a house found a hidden passage."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "socotra"
+   ],
+   "wiki": "Derinkuyu_underground_city"
+  },
+  {
+   "id": "hashima-island",
+   "name": "Hashima Island",
+   "country": "Japan",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 32.6278,
+    "lng": 129.7386
+   },
+   "categories": [
+    "Forgotten",
+    "Human Creations"
+   ],
+   "collection": "forgotten",
+   "tagline": "A coal-mining island left empty since 1974.",
+   "intro": "Hashima, off Nagasaki, is a dense concrete island of abandoned apartment blocks built around an undersea coal mine.",
+   "history": "Coal mining began in the late 19th century, and the mine closed in 1974. The site later joined Japan's Meiji Industrial Revolution UNESCO listing, and its wartime forced-labour history is part of the ongoing public record.",
+   "facts": [
+    "It is often nicknamed Gunkanjima, meaning Battleship Island.",
+    "The island is small enough to walk end to end in minutes.",
+    "At its peak in 1959 the island held more than 5,000 residents on a few hectares."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "derinkuyu"
+   ],
+   "wiki": "Hashima_Island"
+  },
+  {
+   "id": "pamukkale",
+   "name": "Pamukkale",
+   "country": "Türkiye",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 37.92,
+    "lng": 29.12
+   },
+   "categories": [
+    "Unreal",
+    "Landscapes"
+   ],
+   "collection": "unreal",
+   "tagline": "White terraces built by flowing spring water.",
+   "intro": "Hot, mineral-rich springs on a hillside in south-western Türkiye deposit travertine, building white terraces and shallow pools. The ruins of Hierapolis stand above them.",
+   "history": "Hierapolis was founded in the 2nd century BC and became a spa town. Hierapolis-Pamukkale was inscribed as a UNESCO World Heritage Site in 1988.",
+   "facts": [
+    "Pamukkale means cotton castle in Turkish.",
+    "The terraces are travertine, a form of calcium carbonate left behind by the spring water.",
+    "The ancient spa town of Hierapolis was built beside the springs."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "badab-e-surt",
+    "derinkuyu"
+   ],
+   "wiki": "Pamukkale"
+  },
+  {
+   "id": "waitomo-caves",
+   "name": "Waitomo Glowworm Caves",
+   "country": "New Zealand",
+   "continent": "Oceania",
+   "coordinates": {
+    "lat": -38.2605,
+    "lng": 175.1032
+   },
+   "categories": [
+    "Underground",
+    "Nature's Mysteries"
+   ],
+   "collection": "underground",
+   "tagline": "A cave ceiling lit by living stars.",
+   "intro": "In limestone caves on New Zealand's North Island, glowworm larvae hang threads from the ceiling and glow to attract prey, turning the roof into a field of blue-green light.",
+   "history": "The caves were explored in 1887 by the Māori chief Tāne Tinorau and the English surveyor Fred Mace. The land and caves have long been important to local Māori.",
+   "facts": [
+    "The glowing species, Arachnocampa luminosa, is found only in New Zealand.",
+    "The larvae glow more brightly when they are hungry.",
+    "The caves formed in limestone, which water slowly dissolves."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "son-doong",
+    "great-blue-hole"
+   ],
+   "wiki": "Waitomo_Caves"
+  },
+  {
+   "id": "lake-natron",
+   "name": "Lake Natron",
+   "country": "Tanzania",
+   "continent": "Africa",
+   "coordinates": {
+    "lat": -2.42,
+    "lng": 36.0
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Landscapes"
+   ],
+   "collection": "nature",
+   "tagline": "A caustic soda lake that flamingos call home.",
+   "intro": "Lake Natron lies in the Gregory Rift of northern Tanzania. Its shallow, highly alkaline water is tinted red and orange by salt-loving microorganisms.",
+   "history": "The lake is fed by mineral-rich hot springs and shrinks and grows with the seasons. It is a Ramsar-listed wetland.",
+   "facts": [
+    "It is the main breeding ground in East Africa for lesser flamingos.",
+    "The nearby volcano Ol Doinyo Lengai erupts natrocarbonatite lava, which is unusually cool and fluid.",
+    "Its water is rich in sodium carbonate and highly alkaline."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "danakil-depression",
+    "socotra"
+   ],
+   "wiki": "Lake_Natron"
+  },
+  {
+   "id": "darvaza-gas-crater",
+   "name": "Darvaza Gas Crater",
+   "country": "Turkmenistan",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 40.2525,
+    "lng": 58.4396
+   },
+   "categories": [
+    "Human Creations",
+    "Unreal"
+   ],
+   "collection": "human",
+   "tagline": "A burning crater in the Karakum Desert.",
+   "intro": "A natural gas field collapsed during drilling in the Karakum Desert and left a crater about 70 metres wide that has burned for decades. Locals call it the Door to Hell.",
+   "history": "The crater is usually dated to Soviet-era drilling in 1971, though the exact origin is debated. In 2022 Turkmenistan's president called for ways to put the fire out.",
+   "facts": [
+    "It sits near the village of Darvaza, in the middle of the Karakum Desert.",
+    "The fire burns natural gas, mainly methane, escaping from the ground.",
+    "The crater's origin story is widely repeated but has little firm documentation."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "danakil-depression",
+    "badab-e-surt"
+   ],
+   "wiki": "Darvaza_gas_crater"
+  },
+  {
+   "id": "zhangye-danxia",
+   "name": "Zhangye Danxia",
+   "country": "China",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 38.93,
+    "lng": 100.12
+   },
+   "categories": [
+    "Unreal",
+    "Landscapes"
+   ],
+   "collection": "unreal",
+   "tagline": "Hills striped like layered pastel paint.",
+   "intro": "In Gansu province, bands of red sandstone and other minerals form striped, eroded ridges that look painted, especially at sunrise and after rain.",
+   "history": "The colours come from sedimentary layers laid down over a very long time, then tilted and weathered into ridges.",
+   "facts": [
+    "Danxia is a Chinese term for this kind of red-bed landform.",
+    "The stripes mark different mineral layers in the rock.",
+    "The site lies in a national geopark in Gansu province."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "reed-flute-cave",
+    "darvaza-gas-crater"
+   ],
+   "wiki": "Zhangye_National_Geopark"
+  },
+  {
+   "id": "lencois-maranhenses",
+   "name": "Lençóis Maranhenses",
+   "country": "Brazil",
+   "continent": "South America",
+   "coordinates": {
+    "lat": -2.53,
+    "lng": -43.13
+   },
+   "categories": [
+    "Unreal",
+    "Landscapes"
+   ],
+   "collection": "unreal",
+   "tagline": "White dunes, blue lagoons.",
+   "intro": "On Brazil's north-eastern coast, rolling white sand dunes fill each year with clear rainwater lagoons. The park is protected as a national park.",
+   "history": "Lençóis Maranhenses National Park was created in 1981. Lençóis is Portuguese for bedsheets, a nod to the look of the dunes.",
+   "facts": [
+    "Rain collects above an impermeable layer beneath the sand to form the lagoons.",
+    "The lagoons are fullest after the rainy season.",
+    "It is not a desert in the strict sense, because it receives heavy seasonal rain."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "salar-de-uyuni",
+    "mount-roraima"
+   ],
+   "wiki": "Lençóis_Maranhenses_National_Park"
+  },
+  {
+   "id": "mount-roraima",
+   "name": "Mount Roraima",
+   "country": "Venezuela, Guyana and Brazil",
+   "continent": "South America",
+   "coordinates": {
+    "lat": 5.1433,
+    "lng": -60.7625
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Landscapes",
+    "Isolated"
+   ],
+   "collection": "nature",
+   "tagline": "A table mountain with cliffs on every side.",
+   "intro": "Roraima is a tepui, a flat-topped sandstone massif with near-vertical cliffs, rising above the Guiana Highlands where three countries meet.",
+   "history": "The plateau lies within Venezuela's Canaima National Park, a UNESCO World Heritage Site since 1994. Arthur Conan Doyle's 1912 novel The Lost World drew on accounts of such plateaus.",
+   "facts": [
+    "Its summit stands at about 2,810 metres.",
+    "The cliffs isolate the summit, so some of its plants and animals are found nowhere else.",
+    "The summit marks the meeting point of Venezuela, Guyana and Brazil."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "lencois-maranhenses",
+    "salar-de-uyuni"
+   ],
+   "wiki": "Mount_Roraima"
+  },
+  {
+   "id": "badab-e-surt",
+   "name": "Badab-e Surt",
+   "country": "Iran",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 36.38,
+    "lng": 53.65
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Unreal"
+   ],
+   "collection": "nature",
+   "tagline": "Orange terraces fed by mineral springs.",
+   "intro": "In northern Iran, two springs with very different water chemistry deposit travertine in stepped terraces coloured orange, red and yellow.",
+   "history": "The terraces build slowly as mineral-laden water flows downhill and leaves deposits behind, a process still shaping the site.",
+   "facts": [
+    "One spring is salty and the other is bitter.",
+    "The colours come from mineral deposits, including iron compounds.",
+    "The terraces are a travertine formation, like those at Pamukkale."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "pamukkale",
+    "darvaza-gas-crater"
+   ],
+   "wiki": "Badab-e_Surt"
+  },
+  {
+   "id": "reed-flute-cave",
+   "name": "Reed Flute Cave",
+   "country": "China",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 25.31,
+    "lng": 110.27
+   },
+   "categories": [
+    "Underground",
+    "Human Creations"
+   ],
+   "collection": "underground",
+   "tagline": "A limestone cave lit like a stage set.",
+   "intro": "Reed Flute Cave, near Guilin, is a limestone cave filled with stalactites, stalagmites and rock formations, now lit in coloured light for visitors.",
+   "history": "The cave takes its name from reeds that grow outside it, which were used to make flutes. Inscriptions on its walls record visits over many centuries.",
+   "facts": [
+    "It formed in karst limestone, which water slowly dissolves.",
+    "Colour lighting is a modern addition for visitors.",
+    "Guilin is known for its karst hills and caves."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "zhangye-danxia",
+    "son-doong"
+   ],
+   "wiki": "Reed_Flute_Cave"
+  },
+  {
+   "id": "deadvlei",
+   "name": "Deadvlei",
+   "country": "Namibia",
+   "continent": "Africa",
+   "coordinates": {
+    "lat": -24.7627,
+    "lng": 15.2942
+   },
+   "categories": [
+    "Unreal",
+    "Landscapes"
+   ],
+   "collection": "unreal",
+   "tagline": "Dead trees on a white clay pan.",
+   "intro": "A white clay pan in the Namib-Naukluft National Park is ringed by red dunes and dotted with blackened, long-dead camel thorn trees.",
+   "history": "The trees died after the river that once flooded the pan was blocked by shifting dunes. They are dry enough to have stayed standing for centuries.",
+   "facts": [
+    "The trees are estimated to be roughly 900 years old.",
+    "The surrounding dunes include some of the tallest in the world.",
+    "The Namib is widely regarded as one of the oldest deserts on Earth."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "kolmanskop",
+    "salar-de-uyuni"
+   ],
+   "wiki": "Deadvlei"
+  },
+  {
+   "id": "marble-caves",
+   "name": "Marble Caves",
+   "country": "Chile",
+   "continent": "South America",
+   "coordinates": {
+    "lat": -46.65,
+    "lng": -72.6
+   },
+   "categories": [
+    "Underground",
+    "Unreal"
+   ],
+   "collection": "underground",
+   "tagline": "Marble caverns carved by a glacial lake.",
+   "intro": "On General Carrera Lake in Chilean Patagonia, waves have carved smooth caverns and pillars into a marble peninsula, tinted blue by the lake.",
+   "history": "The caves formed over thousands of years as lake water eroded the marble. The lake is known as Lago Buenos Aires on the Argentine side.",
+   "facts": [
+    "The blue colour changes with the lake's level and the light.",
+    "They are reached by boat from Puerto Río Tranquilo.",
+    "The lake is shared by Chile and Argentina."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "great-blue-hole",
+    "salar-de-uyuni"
+   ],
+   "wiki": "Marble_Caves"
+  },
+  {
+   "id": "fly-geyser",
+   "name": "Fly Geyser",
+   "country": "United States",
+   "continent": "North America",
+   "coordinates": {
+    "lat": 40.8606,
+    "lng": -119.3322
+   },
+   "categories": [
+    "Human Creations",
+    "Unreal"
+   ],
+   "collection": "human",
+   "tagline": "An accidental geyser that built itself a mountain.",
+   "intro": "In Nevada's Black Rock Desert, a geothermal well that was drilled and not properly sealed now sends hot water over mineral mounds coloured by algae.",
+   "history": "The geyser began after a well was drilled in 1964. Mineral deposits then built the mounds. The site is on private land.",
+   "facts": [
+    "It was created by drilling, not by natural processes alone.",
+    "Thermophilic algae colour the mounds green and red.",
+    "The site lies in the Black Rock Desert, in Nevada."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "pamukkale",
+    "badab-e-surt"
+   ],
+   "wiki": "Fly_Geyser"
+  },
+  {
+   "id": "meteora",
+   "name": "Meteora",
+   "country": "Greece",
+   "continent": "Europe",
+   "coordinates": {
+    "lat": 39.7217,
+    "lng": 21.6306
+   },
+   "categories": [
+    "Human Creations",
+    "Landscapes"
+   ],
+   "collection": "human",
+   "tagline": "Monasteries on top of sandstone pillars.",
+   "intro": "In Thessaly, monasteries stand on towering sandstone pillars. Monks first built them to retreat from the world and keep their distance from invaders.",
+   "history": "Meteora was inscribed as a UNESCO World Heritage Site in 1988. The monasteries date from the 14th century onward.",
+   "facts": [
+    "Originally there were 24 monasteries, and six remain active.",
+    "The Holy Trinity monastery appears in the 1981 film For Your Eyes Only.",
+    "Early monks once reached them using ladders and hoisting nets."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "lalibela",
+    "craco"
+   ],
+   "wiki": "Meteora"
+  },
+  {
+   "id": "lalibela",
+   "name": "Lalibela",
+   "country": "Ethiopia",
+   "continent": "Africa",
+   "coordinates": {
+    "lat": 12.0317,
+    "lng": 39.0472
+   },
+   "categories": [
+    "Human Creations",
+    "Underground"
+   ],
+   "collection": "human",
+   "tagline": "Churches carved downward into living rock.",
+   "intro": "Lalibela's churches are cut from solid rock and sunk into the ground, linked by trenches and tunnels, and still used for worship.",
+   "history": "The churches are traditionally attributed to King Lalibela in the 12th to 13th century. Lalibela was inscribed as a UNESCO World Heritage Site in 1978.",
+   "facts": [
+    "There are eleven churches in the main groups.",
+    "Each is carved from a single mass of rock.",
+    "It was one of the first twelve sites to be placed on the UNESCO World Heritage List."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "danakil-depression",
+    "derinkuyu"
+   ],
+   "wiki": "Lalibela"
+  },
+  {
+   "id": "rapa-nui",
+   "name": "Rapa Nui",
+   "country": "Chile",
+   "continent": "Oceania",
+   "coordinates": {
+    "lat": -27.1127,
+    "lng": -109.3497
+   },
+   "categories": [
+    "Isolated",
+    "Human Creations"
+   ],
+   "collection": "isolated",
+   "tagline": "An island of stone giants in the Pacific.",
+   "intro": "Rapa Nui, or Easter Island, is a volcanic island in the South Pacific known for its moai, monumental statues carved from volcanic rock.",
+   "history": "Polynesian settlers reached the island, with recent studies pointing to about the 13th century. Rapa Nui National Park was inscribed as a UNESCO World Heritage Site in 1995.",
+   "facts": [
+    "It has hundreds of moai, many carved at the Rano Raraku quarry.",
+    "It is one of the most remote inhabited islands in the world.",
+    "The island belongs to Chile and lies roughly 3,500 kilometres off its coast."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "tristan-da-cunha",
+    "socotra"
+   ],
+   "wiki": "Easter_Island"
+  },
+  {
+   "id": "svalbard-seed-vault",
+   "name": "Svalbard Global Seed Vault",
+   "country": "Norway",
+   "continent": "Europe",
+   "coordinates": {
+    "lat": 78.2356,
+    "lng": 15.4914
+   },
+   "categories": [
+    "Human Creations",
+    "Isolated"
+   ],
+   "collection": "isolated",
+   "tagline": "A frozen backup of the world's crops.",
+   "intro": "Cut into a mountain on the Norwegian archipelago of Svalbard, the vault stores duplicate seeds from gene banks around the world as insurance against loss.",
+   "history": "The vault opened in 2008 and is run by the Norwegian government, Nordgen and the Crop Trust. It is meant to protect crop diversity.",
+   "facts": [
+    "Its capacity is about 4.5 million seed varieties.",
+    "The first withdrawal was made in 2015 by a research centre in Syria.",
+    "Permafrost and the mountain keep the seeds cold."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "giants-causeway",
+    "blood-falls"
+   ],
+   "wiki": "Svalbard_Global_Seed_Vault"
+  },
+  {
+   "id": "nazca-lines",
+   "name": "Nazca Lines",
+   "country": "Peru",
+   "continent": "South America",
+   "coordinates": {
+    "lat": -14.7333,
+    "lng": -75.1333
+   },
+   "categories": [
+    "Forgotten",
+    "Human Creations"
+   ],
+   "collection": "forgotten",
+   "tagline": "Giant drawings in the desert floor.",
+   "intro": "On Peru's arid coastal plain, huge lines and figures of animals and shapes are scratched into the ground and best seen from above.",
+   "history": "They were made by the Nazca culture, roughly between 500 BCE and 500 CE, by moving reddish stones to expose paler ground. They were inscribed as a UNESCO World Heritage Site in 1994.",
+   "facts": [
+    "Some figures are hundreds of metres across.",
+    "Maria Reiche spent decades studying and protecting the lines.",
+    "The dry, windless climate has helped preserve them."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "salar-de-uyuni",
+    "mount-roraima"
+   ],
+   "wiki": "Nazca_Lines"
+  },
+  {
+   "id": "blood-falls",
+   "name": "Blood Falls",
+   "country": "Antarctica",
+   "continent": "Antarctica",
+   "coordinates": {
+    "lat": -77.72,
+    "lng": 162.27
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Isolated"
+   ],
+   "collection": "nature",
+   "tagline": "A red stain on a glacier in Antarctica.",
+   "intro": "Blood Falls pours iron-rich, salty water from Taylor Glacier into West Lake Bonney in the McMurdo Dry Valleys, where it turns rust red as the iron oxidises.",
+   "history": "The feature was discovered by the geologist Griffith Taylor in 1911. Early explanations blamed algae, but the colour comes from iron in the water.",
+   "facts": [
+    "The water is a salty brine and does not freeze at ordinary glacier temperatures.",
+    "The brine is thought to come from beneath the glacier.",
+    "It lies in the McMurdo Dry Valleys, one of the driest regions on Earth."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "svalbard-seed-vault",
+    "tristan-da-cunha"
+   ],
+   "wiki": "Blood_Falls"
+  },
+  {
+   "id": "great-blue-hole",
+   "name": "Great Blue Hole",
+   "country": "Belize",
+   "continent": "North America",
+   "coordinates": {
+    "lat": 17.3157,
+    "lng": -87.5346
+   },
+   "categories": [
+    "Underground",
+    "Unreal"
+   ],
+   "collection": "underground",
+   "tagline": "A dark circle in a turquoise reef.",
+   "intro": "Off the coast of Belize, a nearly circular marine sinkhole, about 300 metres wide, opens like a dark eye in the Lighthouse Reef atoll.",
+   "history": "It formed as a limestone cave that collapsed when sea levels were lower during the last ice ages. It is part of the Belize Barrier Reef Reserve System, a UNESCO World Heritage Site.",
+   "facts": [
+    "It is roughly 120 metres deep.",
+    "Jacques Cousteau helped bring it fame in 1971.",
+    "It is a favourite for divers, who see stalactites far below the surface."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "marble-caves",
+    "waitomo-caves"
+   ],
+   "wiki": "Great_Blue_Hole"
+  },
+  {
+   "id": "kolmanskop",
+   "name": "Kolmanskop",
+   "country": "Namibia",
+   "continent": "Africa",
+   "coordinates": {
+    "lat": -26.7,
+    "lng": 15.23
+   },
+   "categories": [
+    "Forgotten",
+    "Human Creations"
+   ],
+   "collection": "forgotten",
+   "tagline": "A diamond town reclaimed by the desert.",
+   "intro": "In the Namib Desert near Lüderitz, a diamond-mining town of German-style houses is slowly filling with sand.",
+   "history": "The town grew after a worker found a diamond there in 1908. It was abandoned in the 1950s when richer fields were found elsewhere.",
+   "facts": [
+    "Sand has drifted into many of the empty houses.",
+    "It once had a hospital, a ballroom and a theatre.",
+    "It is now a ghost town and a tourist site."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "deadvlei",
+    "hashima-island"
+   ],
+   "wiki": "Kolmanskop"
+  },
+  {
+   "id": "craco",
+   "name": "Craco",
+   "country": "Italy",
+   "continent": "Europe",
+   "coordinates": {
+    "lat": 40.38,
+    "lng": 16.44
+   },
+   "categories": [
+    "Forgotten",
+    "Human Creations"
+   ],
+   "collection": "forgotten",
+   "tagline": "A medieval hilltop town left to landslides.",
+   "intro": "Craco, in southern Italy's Basilicata region, is a medieval town of stone buildings perched on a ridge and abandoned in the 20th century.",
+   "history": "Landslides and instability led to its evacuation in the 1960s. Residents were rehoused in a new settlement nearby.",
+   "facts": [
+    "Landslides drove its abandonment, with a major one in 1963.",
+    "The empty town has appeared in films.",
+    "It is now protected and open mainly for guided visits."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "derinkuyu",
+    "hashima-island"
+   ],
+   "wiki": "Craco"
+  },
+  {
+   "id": "tristan-da-cunha",
+   "name": "Tristan da Cunha",
+   "country": "United Kingdom",
+   "continent": "Africa",
+   "coordinates": {
+    "lat": -37.11,
+    "lng": -12.28
+   },
+   "categories": [
+    "Isolated",
+    "Landscapes"
+   ],
+   "collection": "isolated",
+   "tagline": "The most remote settlement on Earth.",
+   "intro": "Tristan da Cunha is a volcanic island in the South Atlantic and a British Overseas Territory, with a single settlement, Edinburgh of the Seven Seas.",
+   "history": "In 1961 a volcanic eruption forced the islanders to evacuate to England. Most returned in 1963.",
+   "facts": [
+    "The nearest inhabited land is Saint Helena, roughly 2,400 kilometres away.",
+    "Only a few hundred people live on the island.",
+    "Supplies arrive by ship, because there is no airport."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "socotra",
+    "rapa-nui"
+   ],
+   "wiki": "Tristan_da_Cunha"
+  },
+  {
+   "id": "lonar-crater",
+   "name": "Lonar Crater",
+   "country": "India",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 19.9767,
+    "lng": 76.5086
+   },
+   "categories": [
+    "Nature's Mysteries",
+    "Unreal"
+   ],
+   "collection": "nature",
+   "tagline": "A meteorite crater holding a salt lake in the Deccan.",
+   "intro": "In Maharashtra, a near-circular crater in volcanic basalt holds a saline, alkaline lake. Old temples stand on its floor and rim.",
+   "history": "The crater formed from a meteorite impact on the Deccan Plateau. Age estimates vary widely, with studies pointing to roughly half a million years.",
+   "facts": [
+    "The crater is about 1.2 kilometres across.",
+    "It is one of very few impact craters on Earth formed in basalt.",
+    "In 2020 the lake turned pink, which researchers linked to salt-loving microorganisms."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "danakil-depression",
+    "badab-e-surt"
+   ],
+   "wiki": "Lonar_crater"
+  },
+  {
+   "id": "living-root-bridges",
+   "name": "Living Root Bridges",
+   "country": "India",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 25.25,
+    "lng": 91.69
+   },
+   "categories": [
+    "Human Creations",
+    "Landscapes"
+   ],
+   "collection": "human",
+   "tagline": "Bridges grown from the roots of living trees.",
+   "intro": "In the wet hills of Meghalaya, bridges across streams are grown, not built, by guiding the aerial roots of rubber fig trees until they interlock.",
+   "history": "The Khasi and Jaintia peoples have grown these bridges for generations to cross fast-flowing streams in one of the wettest parts of the world.",
+   "facts": [
+    "The bridges are grown from the roots of Ficus elastica, the Indian rubber tree.",
+    "They can take a decade or more to become strong enough to use.",
+    "They strengthen as the roots thicken, and some are believed to be centuries old."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "meteora",
+    "reed-flute-cave"
+   ],
+   "wiki": "Living_root_bridge"
+  },
+  {
+   "id": "ellora-caves",
+   "name": "Ellora Caves",
+   "country": "India",
+   "continent": "Asia",
+   "coordinates": {
+    "lat": 20.0258,
+    "lng": 75.178
+   },
+   "categories": [
+    "Human Creations"
+   ],
+   "collection": "human",
+   "tagline": "A temple carved from one rock, from the top down.",
+   "intro": "Ellora in Maharashtra is a complex of rock-cut Buddhist, Hindu and Jain temples and monasteries. Its Kailasa temple was carved out of a single rock.",
+   "history": "The caves were cut between roughly the 6th and 10th centuries. Kailasa is generally attributed to the Rashtrakuta dynasty in the 8th century.",
+   "facts": [
+    "The Kailasa temple was excavated from the top down out of solid basalt.",
+    "About 34 caves line a basalt escarpment, with Buddhist, Hindu and Jain works side by side.",
+    "Ellora was inscribed as a UNESCO World Heritage Site in 1983."
+   ],
+   "images": {
+    "hero": null,
+    "gallery": []
+   },
+   "credits": "Lead image from the English Wikipedia article (credit on Wikimedia Commons)",
+   "nearby": [
+    "lalibela",
+    "derinkuyu"
+   ],
+   "wiki": "Ellora_Caves"
+  }
+ ]
+}

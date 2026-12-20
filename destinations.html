@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Destinations | Atlas Obscura</title><meta name="description" content="Browse extraordinary places by category, country and continent.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Inter:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages/cards.css"><link rel="stylesheet" href="css/pages/destinations.css">
+</head><body>
+<main id="main"><header class="pghead wrap"><p class="mono muted">Destinations</p><h1 data-split>Places worth the <em>detour.</em></h1></header>
+<div class="toolbar"><div class="wrap toolbar__in"><div class="field"><label for="q" class="sr-only">Search destinations or countries</label><input id="q" type="search" placeholder="Search a place or country" autocomplete="off"></div>
+ <div id="chips" class="chips" role="group" aria-label="Filter by category"></div>
+ <div class="field"><label for="sort" class="mono muted">Sort</label><select id="sort"><option value="az">Name A to Z</option><option value="country">Country</option><option value="continent">Continent</option></select></div>
+ <p class="mono muted" id="count" role="status"></p></div></div>
+<section class="wrap"><div class="gal" id="gal"></div>
+ <div class="empty" id="empty" hidden><p class="big">Uncharted.</p><p class="muted">No place matches those filters.</p><button class="btn" id="reset">Clear filters</button></div></section></main><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+<script type="module" src="js/pages/destinations.js"></script></body></html>

@@ -1,0 +1,16 @@
+:root{
+  --obsidian:#151713;--ivory:#F0EBDD;--olive:#777B58;--orange:#C46B45;--stone:#92918A;
+  --line:color-mix(in srgb,var(--ivory) 14%,transparent);
+  --f-display:"Cormorant Garamond",Georgia,serif;
+  --f-body:"Inter",system-ui,sans-serif;
+  --f-mono:"Space Mono",ui-monospace,monospace;
+  --t-hero:clamp(3.2rem,11vw,12rem);
+  --t-h1:clamp(2.4rem,6vw,6rem);
+  --t-h2:clamp(1.8rem,3.4vw,3.4rem);
+  --t-body:clamp(.95rem,.9rem + .2vw,1.05rem);
+  --t-label:.7rem;
+  --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2.5rem;--s5:4rem;--s6:7rem;
+  --gutter:clamp(1rem,3vw,2.5rem);
+  --ease:cubic-bezier(.76,0,.24,1);
+  --nav-h:4.5rem;
+}

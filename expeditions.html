@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Expeditions | Atlas Obscura</title><meta name="description" content="Your saved destinations, custom collections and planned expeditions.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Inter:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages/cards.css"><link rel="stylesheet" href="css/pages/expeditions.css">
+</head><body>
+<main id="main">
+<header class="xhead wrap"><div class="gridlines"></div>
+ <div class="xhead__l"><p class="mono muted">Your personal atlas</p><h1 data-split>My Expeditions</h1><p class="xhead__tag" data-split>Every discovery begins somewhere.</p></div>
+ <div class="xhead__r"><svg class="compass" id="compass" viewBox="0 0 100 100" role="img" aria-label="Compass"><circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-opacity=".5"/><g stroke="currentColor" stroke-opacity=".6"><line x1="50" y1="3" x2="50" y2="13" transform="rotate(0 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(15 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(30 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(45 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(60 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(75 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(90 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(105 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(120 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(135 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(150 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(165 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(180 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(195 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(210 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(225 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(240 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(255 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(270 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(285 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(300 50 50)"/><line x1="50" y1="3" x2="50" y2="13" transform="rotate(315 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(330 50 50)"/><line x1="50" y1="3" x2="50" y2="9" transform="rotate(345 50 50)"/></g><text x="50" y="26" text-anchor="middle" font-family="Space Mono" font-size="8" fill="currentColor">N</text><g class="needle"><path d="M50 30 56 50H44Z" fill="#C46B45"/><path d="M50 70 56 50H44Z" fill="currentColor" fill-opacity=".5"/></g></svg><p class="coord" id="xcoord"></p>
+  <dl class="stats mono"><div><dd data-stat="saved">0</dd><dt>saved</dt></div><div><dd data-stat="expeditions">0</dd><dt>planned</dt></div><div><dd data-stat="collections">0</dd><dt>collections</dt></div></dl></div></header>
+<nav class="qnav" aria-label="Sections"><div class="wrap"><a class="chip" href="#saved">Saved destinations</a><a class="chip" href="#collections">Collections</a><a class="chip" href="#expeditions">Planned expeditions</a></div></nav>
+<section class="wrap sec" id="saved" aria-labelledby="h-saved"><div class="sechead"><h2 id="h-saved">Saved destinations</h2></div><div id="saved-grid"></div></section>
+<section class="wrap sec" id="collections" aria-labelledby="h-col"><div class="sechead"><h2 id="h-col">Your collections</h2><button class="btn" type="button" id="new-col">New collection</button></div><div id="col-grid"></div></section>
+<section class="wrap sec" id="expeditions" aria-labelledby="h-exp"><div class="sechead"><h2 id="h-exp">Planned expeditions</h2><button class="btn" type="button" id="new-exp">Plan an expedition</button></div><div id="exp-list"></div></section>
+<p class="sr-only" id="live" role="status"></p></main>
+<dialog id="dlg-col" aria-labelledby="dc-t"><form id="f-col" novalidate>
+ <header class="dlg__h"><h2 id="dc-t">New collection</h2><button type="button" class="mono dlg__x" data-close>Close</button></header>
+ <label class="mono" for="c-name">Name</label><input id="c-name" maxlength="60" autocomplete="off" required>
+ <label class="mono" for="c-desc">Description</label><textarea id="c-desc" rows="3" maxlength="240"></textarea>
+ <fieldset><legend class="mono">Saved destinations in this collection</legend><div id="c-items" class="checks"></div></fieldset>
+ <p class="err mono" id="c-err" role="alert"></p>
+ <div class="dlg__act"><button class="btn" type="submit">Save collection</button><button class="btn" type="button" id="c-del" hidden>Delete collection</button></div></form></dialog>
+<dialog id="dlg-exp" aria-labelledby="de-t"><form id="f-exp" novalidate>
+ <header class="dlg__h"><h2 id="de-t">Plan an expedition</h2><button type="button" class="mono dlg__x" data-close>Close</button></header>
+ <label class="mono" for="e-title">Title</label><input id="e-title" maxlength="80" autocomplete="off" required>
+ <label class="mono" for="e-date">Planned date</label><input id="e-date" type="date">
+ <label class="mono" for="e-notes">Notes</label><textarea id="e-notes" rows="3" maxlength="600"></textarea>
+ <fieldset><legend class="mono">Choose destinations</legend><input id="e-find" type="search" placeholder="Filter destinations" aria-label="Filter destinations"><div id="e-pick" class="checks"></div></fieldset>
+ <fieldset><legend class="mono">Itinerary order</legend><ol id="e-order" class="order"></ol></fieldset>
+ <p class="err mono" id="e-err" role="alert"></p>
+ <div class="dlg__act"><button class="btn" type="submit">Save expedition</button></div></form></dialog><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="js/pages/expeditions.js"></script></body></html>

@@ -1,0 +1,17 @@
+/* Shared by explore + destination pages */
+.atlas-map{background:var(--obsidian);font-family:var(--f-mono)}
+.atlas-map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) grayscale(.7) brightness(.72) contrast(1.15) sepia(.25)}
+.atlas-map .leaflet-control-attribution{background:rgba(21,23,19,.8);color:var(--stone);font-size:.6rem}.atlas-map .leaflet-control-attribution a{color:var(--ivory)}
+.atlas-map .leaflet-bar a,.xreset{background:var(--obsidian);color:var(--ivory);border:1px solid var(--line);border-radius:0}
+.atlas-map .leaflet-bar{border:0;box-shadow:none}.atlas-map .leaflet-bar a:hover,.xreset:hover{background:var(--orange);color:var(--obsidian)}
+.atlas-map .leaflet-control-scale-line{background:none;color:var(--ivory);border-color:var(--stone);font-size:.6rem}
+.xreset{font:var(--t-label) var(--f-mono);padding:.55rem .8rem;cursor:pointer}
+.xpin{display:grid;place-items:center;width:18px;height:18px;border:1.5px solid var(--ivory);border-radius:50%;background:rgba(21,23,19,.75);transition:transform .35s var(--ease),background .3s}
+.xpin::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange)}
+.leaflet-marker-icon:hover .xpin,.leaflet-marker-icon:focus-visible .xpin{transform:scale(1.4)}
+.xpin.is-sel{background:var(--orange);transform:scale(1.55);animation:ping 2.4s infinite}.xpin.is-sel::after{background:var(--obsidian)}
+.leaflet-tooltip.xtip{background:var(--obsidian);color:var(--ivory);border:1px solid var(--line);border-radius:0;box-shadow:none;font:var(--t-label) var(--f-mono)}
+.leaflet-tooltip-top.xtip::before{border-top-color:var(--obsidian)}
+.save--text,.panel .save,.dhero .save{position:static;width:auto;height:auto;border-radius:999px;display:inline-flex;gap:.6rem;padding:.95rem 1.5rem;font:var(--t-label) var(--f-mono);letter-spacing:.1em;border:1px solid var(--ivory);background:transparent}
+.save--text svg{width:.9rem}.save__t::before{content:"Save"}.save[aria-pressed=true] .save__t::before{content:"Saved"}
+.save--text:hover{transform:none;border-color:var(--orange)}
